@@ -1,0 +1,2 @@
+Eval_AverageEpLen,Eval_AverageReturn,Eval_MaxReturn,Eval_MinReturn,Eval_StdReturn,Initial_DataCollection_AverageReturn,TimeSinceStart,Train_AverageEpLen,Train_AverageReturn,Train_EnvstepsSoFar,Train_MaxReturn,Train_MinReturn,Train_StdReturn,Training Loss,step
+552.0,2561.0417,4851.963,1380.407,1620.1804,4713.6533,0.6388568878173828,1000.0,4713.6533,2000,4725.8496,4701.4565,12.196533,0.0016883364878594875,0

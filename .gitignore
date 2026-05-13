@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Generated experiment outputs
+results/**/*.pt
+results/**/*.pkl
+events.out.tfevents.*
+*.mp4
+
+# Large local installers and archives
+*.dmg
+*.zip
+
+# Course handouts / local submissions
+*.pdf
+*.docx
